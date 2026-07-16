@@ -1,0 +1,15 @@
+# Indian Vehicle Detection Dataset — YOLO format
+# Dataset managed via Roboflow (see README.roboflow.txt for details)
+
+path: ./merged_vehicle_dataset    # dataset root (relative to train.py)
+train: train/images
+val:   valid/images
+test:  # (optional) test split
+
+# Number of classes
+nc: 2
+
+# Class names
+names:
+  0: Auto        # Auto-rickshaw (Indian specific)
+  1: Truck       # Truck / Lorry

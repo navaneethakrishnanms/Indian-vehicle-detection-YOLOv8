@@ -1,0 +1,75 @@
+# ============================================================
+# Indian Vehicle Detection YOLOv8 — .gitignore
+# ============================================================
+
+# ----- Model Weights (large binary files) -------------------
+*.pt
+*.pth
+*.weights
+*.onnx
+*.engine
+*.tflite
+
+# ----- Training Dataset (large, re-downloadable) ------------
+merged_vehicle_dataset/
+
+# ----- Video Files (too large for GitHub) -------------------
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+video_output/
+video_output_iou/
+
+# ----- YOLO Run Outputs (training artifacts) ----------------
+# Ignore model weights inside runs (large binary files)
+runs/**/weights/
+# Keep training metric plots and CSVs — ignore only binary outputs
+runs/**/*.pt
+runs/**/*.onnx
+
+# ----- Merged Predictions (IoU de-dup results) --------------
+merged_predictions_iou/
+
+# ----- Python ---------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+pip-wheel-metadata/
+
+# ----- Virtual Environments ---------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ----- Jupyter Notebooks ------------------------------------
+.ipynb_checkpoints/
+
+# ----- Environment / Secrets --------------------------------
+.env
+.env.*
+*.env
+
+# ----- IDE / Editor -----------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- OS generated files -----------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Logs & Temp ------------------------------------------
+*.log
+*.tmp
+*.bak
